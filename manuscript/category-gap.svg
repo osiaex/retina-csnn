@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="678" viewBox="0 0 1000 678" role="img"><title>15 类干扰下 Retina-CSNN 的配对准确率差</title>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="610" cy="30" r="6" fill="#007568"/>
+<text x="625" y="37" fill="#007568" text-anchor="start" font-size="19">相对残差 CNN</text>
+<rect x="800" y="25" width="10" height="10" fill="#39589b"/>
+<text x="820" y="37" fill="#39589b" text-anchor="start" font-size="19">相对小型 ViT</text>
+<text x="30" y="37" fill="#18374b" text-anchor="start" font-size="19">准确率差（百分点）</text>
+<line x1="175" y1="92" x2="175" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="175" y="79" fill="#18374b" text-anchor="middle" font-size="19">-10</text>
+<line x1="250" y1="92" x2="250" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="250" y="79" fill="#18374b" text-anchor="middle" font-size="19">-5</text>
+<line x1="325" y1="92" x2="325" y2="655" stroke="#18374b" stroke-width="1.4" />
+<text x="325" y="79" fill="#18374b" text-anchor="middle" font-size="19">0</text>
+<line x1="400" y1="92" x2="400" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="400" y="79" fill="#18374b" text-anchor="middle" font-size="19">5</text>
+<line x1="475" y1="92" x2="475" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="475" y="79" fill="#18374b" text-anchor="middle" font-size="19">10</text>
+<line x1="550" y1="92" x2="550" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="550" y="79" fill="#18374b" text-anchor="middle" font-size="19">15</text>
+<line x1="625" y1="92" x2="625" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="625" y="79" fill="#18374b" text-anchor="middle" font-size="19">20</text>
+<line x1="700" y1="92" x2="700" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="700" y="79" fill="#18374b" text-anchor="middle" font-size="19">25</text>
+<line x1="775" y1="92" x2="775" y2="655" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="775" y="79" fill="#18374b" text-anchor="middle" font-size="19">30</text>
+<text x="850" y="79" fill="#007568" text-anchor="middle" font-size="19">CNN</text>
+<text x="944" y="79" fill="#39589b" text-anchor="middle" font-size="19">ViT</text>
+<text x="142" y="119" fill="#18374b" text-anchor="end" font-size="19">高斯噪声</text>
+<line x1="175" y1="131" x2="978" y2="131" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="107" x2="571.2984822934233" y2="107" stroke="#007568" stroke-width="2.5" />
+<circle cx="571.2984822934233" cy="107" r="6" fill="#007568"/>
+<text x="850" y="119" fill="#007568" text-anchor="middle" font-size="19">+16.42</text>
+<line x1="325" y1="119" x2="325.7778246205733" y2="119" stroke="#39589b" stroke-width="2.5" />
+<rect x="320.7778246205733" y="114" width="10" height="10" fill="#39589b"/>
+<text x="944" y="119" fill="#39589b" text-anchor="middle" font-size="19">+0.05</text>
+<text x="142" y="156" fill="#18374b" text-anchor="end" font-size="19">散粒噪声</text>
+<line x1="175" y1="168" x2="978" y2="168" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="144" x2="506.58094435075884" y2="144" stroke="#007568" stroke-width="2.5" />
+<circle cx="506.58094435075884" cy="144" r="6" fill="#007568"/>
+<text x="850" y="156" fill="#007568" text-anchor="middle" font-size="19">+12.11</text>
+<line x1="325" y1="156" x2="344.0408937605397" y2="156" stroke="#39589b" stroke-width="2.5" />
+<rect x="339.0408937605397" y="151" width="10" height="10" fill="#39589b"/>
+<text x="944" y="156" fill="#39589b" text-anchor="middle" font-size="19">+1.27</text>
+<text x="142" y="193" fill="#18374b" text-anchor="end" font-size="19">脉冲噪声</text>
+<line x1="175" y1="205" x2="978" y2="205" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="181" x2="490.1075042158516" y2="181" stroke="#007568" stroke-width="2.5" />
+<circle cx="490.1075042158516" cy="181" r="6" fill="#007568"/>
+<text x="850" y="193" fill="#007568" text-anchor="middle" font-size="19">+11.01</text>
+<line x1="325" y1="193" x2="330.362563237774" y2="193" stroke="#39589b" stroke-width="2.5" />
+<rect x="325.362563237774" y="188" width="10" height="10" fill="#39589b"/>
+<text x="944" y="193" fill="#39589b" text-anchor="middle" font-size="19">+0.36</text>
+<text x="142" y="230" fill="#18374b" text-anchor="end" font-size="19">失焦模糊</text>
+<line x1="175" y1="242" x2="978" y2="242" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="218" x2="375.4510961214165" y2="218" stroke="#007568" stroke-width="2.5" />
+<circle cx="375.4510961214165" cy="218" r="6" fill="#007568"/>
+<text x="850" y="230" fill="#007568" text-anchor="middle" font-size="19">+3.36</text>
+<line x1="325" y1="230" x2="474.17158516020237" y2="230" stroke="#39589b" stroke-width="2.5" />
+<rect x="469.17158516020237" y="225" width="10" height="10" fill="#39589b"/>
+<text x="944" y="230" fill="#39589b" text-anchor="middle" font-size="19">+9.94</text>
+<text x="142" y="267" fill="#18374b" text-anchor="end" font-size="19">毛玻璃模糊</text>
+<line x1="175" y1="279" x2="978" y2="279" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="255" x2="755.6112984822935" y2="255" stroke="#007568" stroke-width="2.5" />
+<circle cx="755.6112984822935" cy="255" r="6" fill="#007568"/>
+<text x="850" y="267" fill="#007568" text-anchor="middle" font-size="19">+28.71</text>
+<line x1="325" y1="267" x2="445.4110455311973" y2="267" stroke="#39589b" stroke-width="2.5" />
+<rect x="440.4110455311973" y="262" width="10" height="10" fill="#39589b"/>
+<text x="944" y="267" fill="#39589b" text-anchor="middle" font-size="19">+8.03</text>
+<text x="142" y="304" fill="#18374b" text-anchor="end" font-size="19">运动模糊</text>
+<line x1="175" y1="316" x2="978" y2="316" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="292" x2="435.33094435075884" y2="292" stroke="#007568" stroke-width="2.5" />
+<circle cx="435.33094435075884" cy="292" r="6" fill="#007568"/>
+<text x="850" y="304" fill="#007568" text-anchor="middle" font-size="19">+7.36</text>
+<line x1="325" y1="304" x2="432.88364249578416" y2="304" stroke="#39589b" stroke-width="2.5" />
+<rect x="427.88364249578416" y="299" width="10" height="10" fill="#39589b"/>
+<text x="944" y="304" fill="#39589b" text-anchor="middle" font-size="19">+7.19</text>
+<text x="142" y="341" fill="#18374b" text-anchor="end" font-size="19">缩放模糊</text>
+<line x1="175" y1="353" x2="978" y2="353" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="329" x2="432.858347386172" y2="329" stroke="#007568" stroke-width="2.5" />
+<circle cx="432.858347386172" cy="329" r="6" fill="#007568"/>
+<text x="850" y="341" fill="#007568" text-anchor="middle" font-size="19">+7.19</text>
+<line x1="325" y1="341" x2="449.73650927487347" y2="341" stroke="#39589b" stroke-width="2.5" />
+<rect x="444.73650927487347" y="336" width="10" height="10" fill="#39589b"/>
+<text x="944" y="341" fill="#39589b" text-anchor="middle" font-size="19">+8.32</text>
+<text x="142" y="378" fill="#18374b" text-anchor="end" font-size="19">雪</text>
+<line x1="175" y1="390" x2="978" y2="390" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="366" x2="446.8212478920742" y2="366" stroke="#007568" stroke-width="2.5" />
+<circle cx="446.8212478920742" cy="366" r="6" fill="#007568"/>
+<text x="850" y="378" fill="#007568" text-anchor="middle" font-size="19">+8.12</text>
+<line x1="325" y1="378" x2="448.73102866779095" y2="378" stroke="#39589b" stroke-width="2.5" />
+<rect x="443.73102866779095" y="373" width="10" height="10" fill="#39589b"/>
+<text x="944" y="378" fill="#39589b" text-anchor="middle" font-size="19">+8.25</text>
+<text x="142" y="415" fill="#18374b" text-anchor="end" font-size="19">霜</text>
+<line x1="175" y1="427" x2="978" y2="427" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="403" x2="514.1505059021922" y2="403" stroke="#007568" stroke-width="2.5" />
+<circle cx="514.1505059021922" cy="403" r="6" fill="#007568"/>
+<text x="850" y="415" fill="#007568" text-anchor="middle" font-size="19">+12.61</text>
+<line x1="325" y1="415" x2="603.941821247892" y2="415" stroke="#39589b" stroke-width="2.5" />
+<rect x="598.941821247892" y="410" width="10" height="10" fill="#39589b"/>
+<text x="944" y="415" fill="#39589b" text-anchor="middle" font-size="19">+18.60</text>
+<text x="142" y="452" fill="#18374b" text-anchor="end" font-size="19">雾</text>
+<line x1="175" y1="464" x2="978" y2="464" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="440" x2="222.87099494097805" y2="440" stroke="#007568" stroke-width="2.5" />
+<circle cx="222.87099494097805" cy="440" r="6" fill="#007568"/>
+<text x="850" y="452" fill="#007568" text-anchor="middle" font-size="19">-6.81</text>
+<line x1="325" y1="452" x2="523.5096964586846" y2="452" stroke="#39589b" stroke-width="2.5" />
+<rect x="518.5096964586846" y="447" width="10" height="10" fill="#39589b"/>
+<text x="944" y="452" fill="#39589b" text-anchor="middle" font-size="19">+13.23</text>
+<text x="142" y="489" fill="#18374b" text-anchor="end" font-size="19">亮度变化</text>
+<line x1="175" y1="501" x2="978" y2="501" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="477" x2="280.0632377740304" y2="477" stroke="#007568" stroke-width="2.5" />
+<circle cx="280.0632377740304" cy="477" r="6" fill="#007568"/>
+<text x="850" y="489" fill="#007568" text-anchor="middle" font-size="19">-3.00</text>
+<line x1="325" y1="489" x2="532.2744519392918" y2="489" stroke="#39589b" stroke-width="2.5" />
+<rect x="527.2744519392918" y="484" width="10" height="10" fill="#39589b"/>
+<text x="944" y="489" fill="#39589b" text-anchor="middle" font-size="19">+13.82</text>
+<text x="142" y="526" fill="#18374b" text-anchor="end" font-size="19">对比度变化</text>
+<line x1="175" y1="538" x2="978" y2="538" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="514" x2="269.89460370994937" y2="514" stroke="#007568" stroke-width="2.5" />
+<circle cx="269.89460370994937" cy="514" r="6" fill="#007568"/>
+<text x="850" y="526" fill="#007568" text-anchor="middle" font-size="19">-3.67</text>
+<line x1="325" y1="526" x2="485.71880269814505" y2="526" stroke="#39589b" stroke-width="2.5" />
+<rect x="480.71880269814505" y="521" width="10" height="10" fill="#39589b"/>
+<text x="944" y="526" fill="#39589b" text-anchor="middle" font-size="19">+10.71</text>
+<text x="142" y="563" fill="#18374b" text-anchor="end" font-size="19">弹性形变</text>
+<line x1="175" y1="575" x2="978" y2="575" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="551" x2="324.1842327150084" y2="551" stroke="#007568" stroke-width="2.5" />
+<circle cx="324.1842327150084" cy="551" r="6" fill="#007568"/>
+<text x="850" y="563" fill="#007568" text-anchor="middle" font-size="19">-0.05</text>
+<line x1="325" y1="563" x2="440.45320404721747" y2="563" stroke="#39589b" stroke-width="2.5" />
+<rect x="435.45320404721747" y="558" width="10" height="10" fill="#39589b"/>
+<text x="944" y="563" fill="#39589b" text-anchor="middle" font-size="19">+7.70</text>
+<text x="142" y="600" fill="#18374b" text-anchor="end" font-size="19">像素化</text>
+<line x1="175" y1="612" x2="978" y2="612" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="588" x2="457.3756323777403" y2="588" stroke="#007568" stroke-width="2.5" />
+<circle cx="457.3756323777403" cy="588" r="6" fill="#007568"/>
+<text x="850" y="600" fill="#007568" text-anchor="middle" font-size="19">+8.83</text>
+<line x1="325" y1="600" x2="477.2196458684654" y2="600" stroke="#39589b" stroke-width="2.5" />
+<rect x="472.2196458684654" y="595" width="10" height="10" fill="#39589b"/>
+<text x="944" y="600" fill="#39589b" text-anchor="middle" font-size="19">+10.15</text>
+<text x="142" y="637" fill="#18374b" text-anchor="end" font-size="19">JPEG压缩</text>
+<line x1="175" y1="649" x2="978" y2="649" stroke="#d9e3e8" stroke-width="0.8" />
+<line x1="325" y1="625" x2="294.8608768971332" y2="625" stroke="#007568" stroke-width="2.5" />
+<circle cx="294.8608768971332" cy="625" r="6" fill="#007568"/>
+<text x="850" y="637" fill="#007568" text-anchor="middle" font-size="19">-2.01</text>
+<line x1="325" y1="637" x2="427.7993254637436" y2="637" stroke="#39589b" stroke-width="2.5" />
+<rect x="422.7993254637436" y="632" width="10" height="10" fill="#39589b"/>
+<text x="944" y="637" fill="#39589b" text-anchor="middle" font-size="19">+6.85</text>
+</svg>

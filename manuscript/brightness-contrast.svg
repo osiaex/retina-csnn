@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-labelledby="title desc">
+<title id="title">同时亮度对比示意图</title>
+<desc id="desc">左侧深灰背景与右侧浅灰背景各有一个大小相同、灰度均为 150 的圆。</desc>
+<rect width="450" height="244" fill="#303030"/>
+<rect x="450" width="450" height="244" fill="#e0e0e0"/>
+<g fill="#969696"><circle cx="225" cy="122" r="49"/><circle cx="675" cy="122" r="49"/></g>
+</svg>

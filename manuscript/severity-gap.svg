@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img"><title>各档干扰下 Retina-CSNN 与两个基线的准确率差</title>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="610" cy="30" r="6" fill="#007568"/>
+<text x="625" y="37" fill="#007568" text-anchor="start" font-size="19">相对残差 CNN</text>
+<rect x="800" y="25" width="10" height="10" fill="#39589b"/>
+<text x="820" y="37" fill="#39589b" text-anchor="start" font-size="19">相对小型 ViT</text>
+<text x="38" y="37" fill="#18374b" text-anchor="start" font-size="19">准确率差（百分点）</text>
+<line x1="92" y1="340" x2="955" y2="340" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="75" y="346" fill="#18374b" text-anchor="end" font-size="19">0</text>
+<line x1="92" y1="277" x2="955" y2="277" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="75" y="283" fill="#18374b" text-anchor="end" font-size="19">3</text>
+<line x1="92" y1="214" x2="955" y2="214" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="75" y="220" fill="#18374b" text-anchor="end" font-size="19">6</text>
+<line x1="92" y1="151" x2="955" y2="151" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="75" y="157" fill="#18374b" text-anchor="end" font-size="19">9</text>
+<line x1="92" y1="88" x2="955" y2="88" stroke="#d9e3e8" stroke-width="1.4" />
+<text x="75" y="94" fill="#18374b" text-anchor="end" font-size="19">12</text>
+<circle cx="140" cy="311.2386172006746" r="6" fill="#007568"/>
+<text x="140" y="339.2386172006746" fill="#007568" text-anchor="middle" font-size="19">1.37</text>
+<text x="140" y="383" fill="#18374b" text-anchor="middle" font-size="19">第 1 档</text>
+<line x1="140" y1="311.2386172006746" x2="330" y2="238.87774030354137" stroke="#007568" stroke-width="3.5" />
+<circle cx="330" cy="238.87774030354137" r="6" fill="#007568"/>
+<text x="330" y="266.8777403035414" fill="#007568" text-anchor="middle" font-size="19">4.82</text>
+<text x="330" y="383" fill="#18374b" text-anchor="middle" font-size="19">第 2 档</text>
+<line x1="330" y1="238.87774030354137" x2="520" y2="198.4418212478921" stroke="#007568" stroke-width="3.5" />
+<circle cx="520" cy="198.4418212478921" r="6" fill="#007568"/>
+<text x="520" y="226.4418212478921" fill="#007568" text-anchor="middle" font-size="19">6.74</text>
+<text x="520" y="383" fill="#18374b" text-anchor="middle" font-size="19">第 3 档</text>
+<line x1="520" y1="198.4418212478921" x2="710" y2="148.21711635750424" stroke="#007568" stroke-width="3.5" />
+<circle cx="710" cy="148.21711635750424" r="6" fill="#007568"/>
+<text x="710" y="133.21711635750424" fill="#007568" text-anchor="middle" font-size="19">9.13</text>
+<text x="710" y="383" fill="#18374b" text-anchor="middle" font-size="19">第 4 档</text>
+<line x1="710" y1="148.21711635750424" x2="900" y2="102.07672849915681" stroke="#007568" stroke-width="3.5" />
+<circle cx="900" cy="102.07672849915681" r="6" fill="#007568"/>
+<text x="900" y="87.07672849915681" fill="#007568" text-anchor="middle" font-size="19">11.33</text>
+<text x="900" y="383" fill="#18374b" text-anchor="middle" font-size="19">第 5 档</text>
+<rect x="135" y="130.2293423271501" width="10" height="10" fill="#39589b"/>
+<text x="140" y="120.2293423271501" fill="#39589b" text-anchor="middle" font-size="19">9.75</text>
+<line x1="140" y1="135.2293423271501" x2="330" y2="135.48903878583477" stroke="#39589b" stroke-width="3.5" />
+<rect x="325" y="130.48903878583477" width="10" height="10" fill="#39589b"/>
+<text x="330" y="120.48903878583477" fill="#39589b" text-anchor="middle" font-size="19">9.74</text>
+<line x1="330" y1="135.48903878583477" x2="520" y2="157.21205733558182" stroke="#39589b" stroke-width="3.5" />
+<rect x="515" y="152.21205733558182" width="10" height="10" fill="#39589b"/>
+<text x="520" y="142.21205733558182" fill="#39589b" text-anchor="middle" font-size="19">8.70</text>
+<line x1="520" y1="157.21205733558182" x2="710" y2="183.3882799325464" stroke="#39589b" stroke-width="3.5" />
+<rect x="705" y="178.3882799325464" width="10" height="10" fill="#39589b"/>
+<text x="710" y="211.3882799325464" fill="#39589b" text-anchor="middle" font-size="19">7.46</text>
+<line x1="710" y1="183.3882799325464" x2="900" y2="217.39966273187184" stroke="#39589b" stroke-width="3.5" />
+<rect x="895" y="212.39966273187184" width="10" height="10" fill="#39589b"/>
+<text x="900" y="245.39966273187184" fill="#39589b" text-anchor="middle" font-size="19">5.84</text>
+</svg>

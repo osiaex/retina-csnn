@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+data/
+runs/four/full/
+runs/four/smoke/
+*.pt
+*.zip
+*.tar*
+probe-retrained.csv
+.ipynb_checkpoints/

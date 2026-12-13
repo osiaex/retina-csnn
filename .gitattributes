@@ -1,0 +1,4 @@
+*.py -text
+*.csv -text
+*.md text eol=lf
+*.svg text eol=lf

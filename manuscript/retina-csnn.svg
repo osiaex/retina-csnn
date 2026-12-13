@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 506" width="1100" height="506" role="img" aria-labelledby="t d">
+<title id="t">Retina-CSNN 的信息流和机制对照</title>
+<desc id="d">输入经明暗分路、第一层卷积、四步脉冲处理和时间平均，输出十类得分。下方为可独立替换的原图输入和连续激活路径。</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#385365"/></marker>
+<style>
+text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#193545;text-anchor:middle;font-size:18px}
+.head{font-weight:700;font-size:21px}.small{font-size:16px;fill:#3b5665}.arrow{stroke:#385365;stroke-width:2.2;fill:none;marker-end:url(#a)}
+.alt{fill:#fff;stroke:#71889a;stroke-dasharray:7 5;stroke-width:2}
+</style></defs>
+<rect width="1100" height="506" rx="14" fill="white"/>
+<rect x="24" y="24" width="1052" height="109" rx="10" fill="#eff4f8"/>
+<rect x="220" y="39" width="305" height="79" rx="9" fill="#c7ebe2"/>
+<text x="108" y="71" class="head">RGB 图像</text><text x="108" y="101">3 × 32 × 32</text>
+<text x="372" y="70" class="head">高斯差分与 ON/OFF 分路</text><text x="372" y="100">6 × 32 × 32</text>
+<text x="686" y="70" class="head">卷积 1 与批归一化</text><text x="686" y="100">32 × 32 × 32</text>
+<text x="959" y="70" class="head">恒定输入电流</text><text x="959" y="100">重复输入 4 步</text>
+<path class="arrow" d="M174 78H214"/><path class="arrow" d="M530 78H574"/><path class="arrow" d="M797 78H852"/>
+<path class="arrow" d="M959 118V153H123V188"/>
+<rect x="24" y="194" width="717" height="109" rx="10" fill="#e4f3ed"/>
+<rect x="780" y="194" width="296" height="109" rx="10" fill="#eff4f8"/>
+<text x="123" y="238" class="head">LIF 1</text><text x="123" y="269">逐步发放</text>
+<text x="372" y="224" class="head">平均池化</text><text x="372" y="250">卷积 2 与批归一化</text><text x="372" y="279" class="small">每步 64 × 16 × 16</text>
+<text x="635" y="238" class="head">LIF 2</text><text x="635" y="269">四步脉冲序列</text>
+<text x="928" y="224" class="head">时间平均与空间池化</text><text x="928" y="251">64 × 8 × 8</text><text x="928" y="279">线性层输出 10 类得分</text>
+<path class="arrow" d="M195 248H255"/><path class="arrow" d="M489 248H546"/><path class="arrow" d="M718 248H776"/>
+<text x="550" y="348" class="head">机制对照中可独立替换的两处设计</text>
+<rect class="alt" x="24" y="372" width="509" height="106" rx="10"/>
+<rect class="alt" x="559" y="372" width="517" height="106" rx="10"/>
+<text x="278" y="411" class="head">替换输入前端</text><text x="278" y="449">复制并缩放 RGB，仍输出六通道</text>
+<text x="817" y="411" class="head">替换神经元响应</text><text x="817" y="449">两层 LIF 改用 ReLU，取消时间展开与平均</text>
+</svg>
