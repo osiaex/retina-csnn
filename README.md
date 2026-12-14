@@ -2,7 +2,7 @@
 
 基于仿生视网膜与脉冲神经元的协同网络图像识别研究
 
-[论文全文](manuscript/paper.md) · [比较协议](manuscript/comparison-v1.md) · [逐种子结果](manuscript/comparison-scores.csv) · [机制对照](runs/four/remote/paired-seeds.csv)
+[比较协议](manuscript/comparison-v1.md) · [逐种子结果](manuscript/comparison-scores.csv) · [机制对照](runs/four/remote/paired-seeds.csv)
 
 研究在相近参数量和训练步数下，固定的中心–周边差分前端与脉冲神经元能否改善受扰图像识别。模型在 CIFAR-10 上训练，在 CIFAR-10-C 的 15 类干扰、5 档强度上等权评测。每种条件保留 9,488 张图像，五个训练种子使用同一数据划分。
 
